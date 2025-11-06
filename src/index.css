@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;900&display=swap");
+
+:root {
+  /* Кольори з дизайну */
+  --color-very-dark-blue: #0d1323;
+  --color-dark-blue: #4c4c4c;
+  --color-desaturated-blue: #34397b;
+  --color-pale-blue: #d0d8ff;
+  --color-pale-blue-nav: #6f76c8;
+  --white: #ffffff;
+  --navy950: #000000;
+  --navy900: #4c4c4c;
+  --navy800: #7e83bb;
+  --navy200: #d1d4ff;
+  --orange300: #ffad92;
+  --purple700: #bf95ff;
+  --purple600: #808080;
+  --purple500: #a1a8f3;
+  --blue300: #55c2e6;
+  --pink400: #ffb2c1;
+  --green400: #8cffbc;
+  --yellow300: #ffe296;
+  --gray200: #d0d0d0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Rubik", "sans-serif";
+  background-color: var(--navy950);
+  color: var(--white);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
